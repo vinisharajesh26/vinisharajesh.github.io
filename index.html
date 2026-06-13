@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinisha Rajesh | Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased scroll-smooth">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="fixed top-0 left-0 w-full bg-slate-950/80 backdrop-blur-md border-b border-slate-900 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">VR.</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-blue-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-blue-400 transition-colors">Skills</a>
+                <a href="#experience" class="hover:text-blue-400 transition-colors">Experience</a>
+                <a href="#achievements" class="hover:text-blue-400 transition-colors">Achievements</a>
+                <a href="#education" class="hover:text-blue-400 transition-colors">Education</a>
+                <a href="#contact" class="hover:text-blue-400 transition-colors">Contact</a>
+            </div>
+            <a href="mailto:vinisharajesh26@gmail.com" class="px-4 py-2 text-xs font-semibold text-slate-950 bg-blue-400 rounded-full hover:bg-blue-300 transition-colors">Contact Me</a>
+        </div>
+    </nav>
+
+    <!-- HERO / IDENTITY SECTION -->
+    <section id="hero" class="pt-32 pb-20 md:pt-40 md:pb-32 px-4 max-w-5xl mx-auto text-center">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span> Open to Global & Remote Opportunities
+        </span>
+        <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white mb-6">
+            Hi, I'm <span class="bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-500 bg-clip-text text-transparent">Vinisha Rajesh</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-slate-400 font-medium max-w-3xl mx-auto mb-4">
+            Software Developer specializing in Java, Quarkus, & High-Performance Fintech Ecosystems.[cite: 1]
+        </p>
+        <p class="text-sm text-slate-500 max-w-2xl mx-auto mb-10">
+            Designing low-latency stock trading features, orchestrating AWS EKS microservices, and optimizing analytical data pipelines.[cite: 1]
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="#experience" class="px-6 py-3 rounded-lg bg-blue-500 hover:bg-blue-600 font-semibold text-white transition-all text-sm shadow-lg shadow-blue-500/20">Explore Experience</a>
+            <a href="mailto:vinisharajesh26@gmail.com" class="px-6 py-3 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-800 font-semibold text-slate-300 transition-all text-sm">Get In Touch</a>
+        </div>
+        <div class="mt-12 flex justify-center space-x-6 text-xl text-slate-400">
+            <a href="https://github.com/vinisharajesh" target="_blank" class="hover:text-white transition-colors"><i class="fab fa-github"></i></a>
+            <a href="https://vinisharajesh.github.io" target="_blank" class="hover:text-white transition-colors"><i class="fas fa-globe"></i></a>
+            <a href="mailto:vinisharajesh26@gmail.com" class="hover:text-white transition-colors"><i class="far fa-envelope"></i></a>
+        </div>
+    </section>
+
+    <!-- CONTENT MODULES -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 pb-24">
+
+        <!-- ABOUT / SUMMARY -->
+        <section id="about" class="scroll-mt-24">
+            <div class="p-8 rounded-2xl bg-slate-900/40 border border-slate-900/80 backdrop-blur-sm">
+                <h2 class="text-2xl font-bold text-white mb-4">Professional Profile</h2>
+                <p class="text-slate-400 leading-relaxed text-sm md:text-base">
+                    Highly analytical Java Software Developer with 2+ years of professional experience specializing in the fintech and trading domain.[cite: 1] Proven expertise in architecting and building high-concurrency microservices using Quarkus and Spring Boot, integrating complex multi-database environments, and deploying robust containerized workloads on AWS.[cite: 1] Adept at managing backend features end-to-end—from initial design and architectural definition through to automated CI/CD deployment and critical production support.[cite: 1] Backed by a strong academic record in computer science (85% B.E. CSE) and multiple industry-standard Java certifications.[cite: 1]
+                </p>
+            </div>
+        </section>
+
+        <!-- FULL TECHNICAL SKILLS GRID -->
+        <section id="skills" class="scroll-mt-24">
+            <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                <span class="w-8 h-1 bg-blue-500 rounded-full"></span> Expertise & Technical Toolkit
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Core Languages -->
+                <div class="p-6 bg-slate-900/30 border border-slate-900 rounded-xl hover:border-slate-800 transition-colors">
+                    <div class="text-blue-400 text-xl mb-3"><i class="fas fa-code"></i></div>
+                    <h3 class="text-white font-semibold mb-2 text-sm tracking-wide uppercase">Core Language</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Java (Multi-threading, Object-Oriented Programming, Concurrency Control)[cite: 1]</p>
+                </div>
+                <!-- Frameworks & Architecture -->
+                <div class="p-6 bg-slate-900/30 border border-slate-900 rounded-xl hover:border-slate-800 transition-colors">
+                    <div class="text-indigo-400 text-xl mb-3"><i class="fas fa-cubes"></i></div>
+                    <h3 class="text-white font-semibold mb-2 text-sm tracking-wide uppercase">Frameworks & Architecture</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Quarkus, Spring Boot, Hibernate, REST APIs, Microservices, Distributed Systems[cite: 1]</p>
+                </div>
+                <!-- Databases & Cache -->
+                <div class="p-6 bg-slate-900/30 border border-slate-900 rounded-xl hover:border-slate-800 transition-colors">
+                    <div class="text-purple-400 text-xl mb-3"><i class="fas fa-database"></i></div>
+                    <h3 class="text-white font-semibold mb-2 text-sm tracking-wide uppercase">Databases & Enterprise Storage</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">MySQL, ClickHouse (Column-oriented OLAP), Redis (In-Memory Caching)[cite: 1]</p>
+                </div>
+                <!-- Infrastructure & Cloud -->
+                <div class="p-6 bg-slate-900/30 border border-slate-900 rounded-xl hover:border-slate-800 transition-colors">
+                    <div class="text-sky-400 text-xl mb-3"><i class="fab fa-aws"></i></div>
+                    <h3 class="text-white font-semibold mb-2 text-sm tracking-wide uppercase">Cloud & Infrastructure</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">AWS (EC2, S3, EKS, ECR), Docker, Kubernetes, Jenkins, Git, GitHub[cite: 1]</p>
+                </div>
+                <!-- Observability & Quality -->
+                <div class="p-6 bg-slate-900/30 border border-slate-900 rounded-xl hover:border-slate-800 transition-colors">
+                    <div class="text-emerald-400 text-xl mb-3"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="text-white font-semibold mb-2 text-sm tracking-wide uppercase">Observability & Quality</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Grafana, Prometheus, AWS CloudWatch, SonarQube[cite: 1]</p>
+                </div>
+                <!-- CI/CD Pipelines -->
+                <div class="p-6 bg-slate-900/30 border border-slate-900 rounded-xl hover:border-slate-800 transition-colors">
+                    <div class="text-amber-400 text-xl mb-3"><i class="fas fa-vial"></i></div>
+                    <h3 class="text-white font-semibold mb-2 text-sm tracking-wide uppercase">CI/CD Engineering</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Automated Jenkins Pipelines, Docker Image Automation, EKS Deployments, Quality Gate Integration[cite: 1]</p>
+                </div>
+            </div>
+            <!-- Domain Note -->
+            <div class="mt-6 p-4 rounded-xl bg-slate-900/20 border border-slate-950 flex flex-wrap gap-2 text-xs text-slate-400">
+                <span class="font-semibold text-slate-300">Core Domain Expertise:[cite: 1]</span>
+                <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800">Financial Technology[cite: 1]</span>
+                <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800">High-Throughput Trading Engines[cite: 1]</span>
+                <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800">eKYC Architecture[cite: 1]</span>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="scroll-mt-24">
+            <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                <span class="w-8 h-1 bg-blue-500 rounded-full"></span> Professional Experience
+            </h2>
+            
+            <div class="relative border-l border-slate-800 ml-4 md:ml-6">
+                <!-- Company Entry -->
+                <div class="relative pl-8 pb-4">
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-blue-500 ring-4 ring-slate-950"></span>
+                    
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-1 mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Codifi Finserv Private Limited[cite: 1]</h3>
+                            <p class="text-blue-400 text-sm font-medium">Software Developer[cite: 1]</p>
+                        </div>
+                        <div class="text-left md:text-right">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-900 border border-slate-800 text-slate-400">April 2024 – Present[cite: 1]</span>
+                            <p class="text-xs text-slate-500 mt-1"><i class="fas fa-map-marker-alt mr-1"></i> Chennai, India[cite: 1]</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-xs italic text-slate-400 mb-6 max-w-2xl bg-slate-900/30 p-3 rounded-lg border border-slate-900">
+                        Fintech enterprise focusing on high-performance stock trading infrastructures and digital financial services.[cite: 1]
+                    </p>
+                    
+                    <!-- Deep-dive technical bullet items -->
+                    <ul class="space-y-4 text-sm text-slate-400">
+                        <li class="flex gap-3">
+                            <span class="text-blue-400 font-bold shrink-0 mt-0.5">▪</span>
+                            <span><strong>Scalable Microservices:</strong> Developed and optimized low-latency microservices using Quarkus and Spring Boot to manage active trading order flows, processing high-volume market data feeds and user accounts securely.[cite: 1]</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-blue-400 font-bold shrink-0 mt-0.5">▪</span>
+                            <span><strong>Data Layer Engineering:</strong> Wrote and fine-tuned complex queries handling relational workloads in MySQL and analytical processing in ClickHouse; engineered a distributed Redis caching layer to systematically mitigate database load spikes.[cite: 1]</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-blue-400 font-bold shrink-0 mt-0.5">▪</span>
+                            <span><strong>Deployment Pipelines:</strong> Managed and scaled Jenkins CI/CD infrastructure tightly coupled with Docker, AWS EKS, and ECR to automate testing, compilation, and isolated container deployment stages.[cite: 1]</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-blue-400 font-bold shrink-0 mt-0.5">▪</span>
+                            <span><strong>eKYC Infrastructure:</strong> Created high-availability document ingestion APIs and compliance verification tracking workflows, connecting with third-party verification vendor microservices.[cite: 1]</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-blue-400 font-bold shrink-0 mt-0.5">▪</span>
+                            <span><strong>Telemetry & SRE Support:</strong> Monitored production environments with SonarQube, AWS CloudWatch, and custom Grafana dashboards; performed rapid code-level debugging during live trading hours to eliminate application errors with zero service degradation.[cite: 1]</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-blue-400 font-bold shrink-0 mt-0.5">▪</span>
+                            <span><strong>Software Craftsmanship:</strong> Participated in thorough peer reviews, drafted automated unit tests to maximize test coverage, and established precise OpenAPI specs for external API consumers.[cite: 1]</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- IMPACT & KEY ACHIEVEMENTS -->
+        <section id="achievements" class="scroll-mt-24">
+            <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                <span class="w-8 h-1 bg-blue-500 rounded-full"></span> Key Achievements & Impact Metrics
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Card 1 -->
+                <div class="p-6 bg-slate-900/20 border border-slate-900 rounded-xl flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-400 shrink-0"><i class="fas fa-gauge-high"></i></div>
+                    <div>
+                        <h3 class="text-white font-semibold text-sm mb-1">40% Global Latency Reduction</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">Identified and resolved complex N+1 data fetch traps, deployed strategic query batching protocols, and established intelligent memory eviction maps inside Redis.[cite: 1]</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-6 bg-slate-900/20 border border-slate-900 rounded-xl flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-indigo-500/10 flex items-center justify-center text-indigo-400 shrink-0"><i class="fas fa-network-wired"></i></div>
+                    <div>
+                        <h3 class="text-white font-semibold text-sm mb-1">Engine Rescaled to 30k+ Sessions</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">Refactored a mission-critical financial processing engine that experienced degradation issues at 500+ users, seamlessly scaling it to sustain massive multi-threaded traffic without data loss.[cite: 1]</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-6 bg-slate-900/20 border border-slate-900 rounded-xl flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 shrink-0"><i class="fas fa-business-time"></i></div>
+                    <div>
+                        <h3 class="text-white font-semibold text-sm mb-1">Accelerated Rollout Target</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">Engineered and shipped the end-to-end user onboarding eKYC submission framework 3 weeks ahead of internal engineering roadmaps.[cite: 1]</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="p-6 bg-slate-900/20 border border-slate-900 rounded-xl flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center text-purple-400 shrink-0"><i class="fas fa-shield-halved"></i></div>
+                    <div>
+                        <h3 class="text-white font-semibold text-sm mb-1">Data Invalidation Correction</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">Traced and eliminated a subtle race condition in cache invalidation routines, correcting trade reporting errors and ensuring data accuracy across downstream workflows.[cite: 1]</p>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="p-6 bg-slate-900/20 border border-slate-900 rounded-xl flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-amber-500/10 flex items-center justify-center text-amber-400 shrink-0"><i class="fas fa-trophy"></i></div>
+                    <div>
+                        <h3 class="text-white font-semibold text-sm mb-1">1st Prize Debugging Winner</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">Won top prize at the National Level Technical Symposium (DACE) for fast code diagnostics and logical debugging across a competitive field of 200+ selected developers.[cite: 1]</p>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="p-6 bg-slate-900/20 border border-slate-900 rounded-xl flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-rose-500/10 flex items-center justify-center text-rose-400 shrink-0"><i class="fas fa-award"></i></div>
+                    <div>
+                        <h3 class="text-white font-semibold text-sm mb-1">Academic & Exam Distinctions</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">Attained Elite Silver status (90%) on the national NPTEL Java Examination, and ranked in the top percentiles of the NMMS competitive exam tracking tracks.[cite: 1]</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACADEMICS & CERTIFICATIONS SPLIT GRID -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-12 scroll-mt-24" id="education">
+            <!-- Left: Education -->
+            <div>
+                <h2 class="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                    <span class="w-6 h-1 bg-blue-500 rounded-full"></span> Education
+                </h2>
+                <div class="space-y-4">
+                    <div class="p-5 bg-slate-900/20 border border-slate-900 rounded-xl">
+                        <span class="text-xs text-blue-400 font-semibold uppercase tracking-wider">Class of 2024 | Score: 85%[cite: 1]</span>
+                        <h4 class="text-white font-bold text-base mt-1">B.E. Computer Science & Engineering</h4>
+                        <p class="text-slate-400 text-xs mt-0.5">Adhi College of Engineering & Technology[cite: 1]</p>
+                    </div>
+                    <div class="p-5 bg-slate-900/20 border border-slate-900 rounded-xl">
+                        <span class="text-xs text-slate-500 font-semibold uppercase tracking-wider">Class of 2020 | Score: 76%[cite: 1]</span>
+                        <h4 class="text-white font-semibold text-sm mt-1">Higher Secondary Course (HSC)</h4>
+                        <p class="text-slate-400 text-xs mt-0.5">Govt Girls Higher Secondary School, Kanji[cite: 1]</p>
+                    </div>
+                    <div class="p-5 bg-slate-900/20 border border-slate-900 rounded-xl">
+                        <span class="text-xs text-slate-500 font-semibold uppercase tracking-wider">Class of 2018 | Score: 90%[cite: 1]</span>
+                        <h4 class="text-white font-semibold text-sm mt-1">SSLC Tracking Tracks</h4>
+                        <p class="text-slate-400 text-xs mt-0.5">Govt Girls Higher Secondary School, Kanji[cite: 1]</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Right: Certifications -->
+            <div>
+                <h2 class="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                    <span class="w-6 h-1 bg-blue-500 rounded-full"></span> Industry Verification
+                </h2>
+                <div class="p-5 bg-slate-900/10 border border-slate-900/60 rounded-xl space-y-4">
+                    <div class="flex items-start gap-3 text-sm">
+                        <div class="text-blue-400 mt-0.5"><i class="fas fa-certificate text-xs"></i></div>
+                        <div>
+                            <span class="text-white font-semibold block">Java Programming Mastery[cite: 1]</span>
+                            <span class="text-slate-400 text-xs">National Programme on Technology Enhanced Learning (NPTEL, Elite Silver 90%)[cite: 1]</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 text-sm">
+                        <div class="text-indigo-400 mt-0.5"><i class="fas fa-certificate text-xs"></i></div>
+                        <div>
+                            <span class="text-white font-semibold block">Cloud Computing Architecture[cite: 1]</span>
+                            <span class="text-slate-400 text-xs">Google Cloud Certified Architectural Track[cite: 1]</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 text-sm">
+                        <div class="text-purple-400 mt-0.5"><i class="fas fa-certificate text-xs"></i></div>
+                        <div>
+                            <span class="text-white font-semibold block">Java Professional Engineering[cite: 1]</span>
+                            <span class="text-slate-400 text-xs">Verified HackerRank & CodeChef Developer Track Certification[cite: 1]</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 text-sm">
+                        <div class="text-sky-400 mt-0.5"><i class="fas fa-certificate text-xs"></i></div>
+                        <div>
+                            <span class="text-white font-semibold block">Mobile Architecture Frameworks[cite: 1]</span>
+                            <span class="text-slate-400 text-xs">Oasis Infobyte Developer Verification[cite: 1]</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="scroll-mt-24 border-t border-slate-900 pt-16">
+            <div class="max-w-xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-white mb-4">Connect With Me</h2>
+                <p class="text-slate-400 text-sm mb-8">Whether you want to discuss low-latency architecture, microservice optimization, or open backend developer roles—feel free to drop a message.</p>
+                
+                <div class="p-6 bg-slate-900/40 border border-slate-900 rounded-2xl space-y-4 text-sm text-slate-300">
+                    <div class="flex items-center justify-center gap-3">
+                        <i class="fas fa-envelope text-blue-400"></i>
+                        <a href="mailto:vinisharajesh26@gmail.com" class="hover:text-blue-400 transition-colors hover:underline">vinisharajesh26@gmail.com</a>[cite: 1]
+                    </div>
+                    <div class="flex items-center justify-center gap-3">
+                        <i class="fas fa-phone text-blue-400"></i>
+                        <a href="tel:+919361392750" class="hover:text-blue-400 transition-colors hover:underline">+91 93613 92750</a>[cite: 1]
+                    </div>
+                    <div class="flex items-center justify-center gap-3 text-slate-400 text-xs pt-2">
+                        <i class="fas fa-location-dot text-indigo-400"></i>
+                        <span>Based in Chennai, India | Relocation Ready</span>[cite: 1]
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SYSTEM FOOTER -->
+    <footer class="border-t border-slate-900 bg-slate-950 py-8 text-center text-xs text-slate-500">
+        &copy; 2026 Vinisha Rajesh. All rights reserved. Built using Tailwind CSS.[cite: 1]
+    </footer>
+
+</body>
+</html>
